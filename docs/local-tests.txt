@@ -1,0 +1,35 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_demo_end_to_end (tests.test_demo.DemoTests.test_demo_end_to_end) ... ok
+test_process_lock_refuses_concurrent_open_and_allows_restart (tests.test_demo.DemoTests.test_process_lock_refuses_concurrent_open_and_allows_restart) ... ok
+test_429_and_rate (tests.test_workflow.Workflow.test_429_and_rate) ... ok
+test_abuse_off_topic_and_promises (tests.test_workflow.Workflow.test_abuse_off_topic_and_promises) ... ok
+test_address_invalid_then_fix (tests.test_workflow.Workflow.test_address_invalid_then_fix) ... ok
+test_address_paraphrase (tests.test_workflow.Workflow.test_address_paraphrase) ... ok
+test_ambiguous (tests.test_workflow.Workflow.test_ambiguous) ... ok
+test_brand_policy (tests.test_workflow.Workflow.test_brand_policy) ... ok
+test_dedup_and_concurrency (tests.test_workflow.Workflow.test_dedup_and_concurrency) ... ok
+test_exact_http_contract (tests.test_workflow.Workflow.test_exact_http_contract) ... ok
+test_explicit_message_id (tests.test_workflow.Workflow.test_explicit_message_id) ... ok
+test_four_languages (tests.test_workflow.Workflow.test_four_languages) ... ok
+test_incorrect_date (tests.test_workflow.Workflow.test_incorrect_date) ... ok
+test_language_switch (tests.test_workflow.Workflow.test_language_switch) ... ok
+test_model_unknown_no_action (tests.test_workflow.Workflow.test_model_unknown_no_action) ... ok
+test_multilingual_optout_paraphrase (tests.test_workflow.Workflow.test_multilingual_optout_paraphrase) ... ok
+test_openings (tests.test_workflow.Workflow.test_openings) ... ok
+test_pagination_and_retry (tests.test_workflow.Workflow.test_pagination_and_retry) ... ok
+test_pending_restart (tests.test_workflow.Workflow.test_pending_restart) ... ok
+test_privacy_injection (tests.test_workflow.Workflow.test_privacy_injection) ... ok
+test_refusal_and_prepaid (tests.test_workflow.Workflow.test_refusal_and_prepaid) ... ok
+test_reminder_and_restart (tests.test_workflow.Workflow.test_reminder_and_restart) ... ok
+test_reminder_cancel (tests.test_workflow.Workflow.test_reminder_cancel) ... ok
+test_stop (tests.test_workflow.Workflow.test_stop) ... ok
+test_takeover (tests.test_workflow.Workflow.test_takeover) ... ok
+test_tenant_isolation (tests.test_workflow.Workflow.test_tenant_isolation) ... ok
+test_unserviceable (tests.test_workflow.Workflow.test_unserviceable) ... ok
+test_write_lost_response (tests.test_workflow.Workflow.test_write_lost_response) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 5.654s
+
+OK

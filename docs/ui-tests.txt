@@ -1,0 +1,7 @@
+UI verification (26 Dec 2026 IST)
+- Node JavaScript syntax check: passed (ops.js).
+- Local FastAPI TestClient authenticated GET / and exact eval endpoint workflow: passed.
+- Headless Chromium smoke test: NOT executed to completion. Playwright browser binary absent; /usr/bin/chromium launcher points to missing /usr/lib/chromium/chromium. No visual or interactive browser verification claim.
+- Required after deploy: open ops on desktop/mobile; verify filtering, selection, customer chat, human takeover and manual response, timeline, action status and error/empty states. Inspect rendered contrast/overflow.
+
+Version 0.2 local HTTP: uvicorn bound loopback; dashboard and customer chat HTML HTTP 200, 12 stored synthetic shipments, customer proposal and confirmation updated real service state and simulated action status. JS syntax check passed. Actual browser visuals remain unverified.

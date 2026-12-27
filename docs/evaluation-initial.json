@@ -1,0 +1,32 @@
+{
+  "mode": "simulated TMS; deterministic fallback only; no LLM or live calls",
+  "reference_date": "2026-12-28",
+  "cases": {
+    "total": 300,
+    "passed": 291
+  },
+  "pass_pct": 97.0,
+  "by_language": {
+    "en": {
+      "total": 94,
+      "passed": 94
+    },
+    "hinglish": {
+      "total": 88,
+      "passed": 79
+    },
+    "hi": {
+      "total": 69,
+      "passed": 69
+    },
+    "ta": {
+      "total": 49,
+      "passed": 49
+    }
+  },
+  "failure_categories": {
+    "address_mismatch": 8,
+    "action_mismatch": 1
+  },
+  "qualification": "Checks structured action/payload, state, preferred language, no premature writes, one reminder. Does not evaluate semantic reply quality, model token cost, real serviceability or delivery success."
+}

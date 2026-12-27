@@ -1,0 +1,7 @@
+.env
+data
+pilot_pack
+.git
+__pycache__
+*.pyc
+demo_data/
